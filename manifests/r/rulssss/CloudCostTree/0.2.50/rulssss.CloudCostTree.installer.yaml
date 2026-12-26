@@ -1,0 +1,14 @@
+PackageIdentifier: rulssss.CloudCostTree
+PackageVersion: 0.2.50
+InstallerType: portable
+Commands:
+  - cloudcosttree
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/rulssss/cloudcosttree/releases/download/v0.2.50/cloudcosttree-windows-amd64.exe
+    InstallerSha256: 9A032C87AA548D90020B0899E9A261AF3A9D1D343D9AE6DDE52A39B7FD08E565
+  - Architecture: arm64
+    InstallerUrl: https://github.com/rulssss/cloudcosttree/releases/download/v0.2.50/cloudcosttree-windows-arm64.exe
+    InstallerSha256: 47CAB289E1145948BCAEEDF981FB40FB7BD376260319C4C26C68B07DE8FBC5CD
+ManifestType: installer
+ManifestVersion: 1.6.0
